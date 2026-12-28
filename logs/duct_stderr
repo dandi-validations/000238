@@ -1,0 +1,30 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-28 17:05:56,463 [    INFO] Validating 3 files
+2026-12-28 17:06:17,551 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-28 17:06:26,806 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-28 17:06:29,468 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-28 17:06:34,054 [    INFO] [1/3] sub-RSpinal-Random-Wave-01/sub-RSpinal-Random-Wave-01_ses-20210724T194543_behavior+ophys.nwb: OK
+2026-12-28 17:06:52,540 [    INFO] [2/3] sub-RSpinal-Random-Wave-07/sub-RSpinal-Random-Wave-07_ses-20211028T210141_behavior+ophys.nwb: 46 issues
+2026-12-28 17:06:57,169 [    INFO] [3/3] sub-RSpinal-Random-Wave-03/sub-RSpinal-Random-Wave-03_ses-20211007T145521_behavior+ophys.nwb: 36 issues
+2026-12-28 17:06:57,656 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 85
+By severity:
+  WARNING: 82
+  INFO: 3
+By validator:
+  nwbinspector: 82
+  dandi: 3
+By standard:
+  N/A: 82
+  DANDI-LAYOUT: 3
+2026-12-28 17:06:57,656 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.28-17.05.54Z-4005.log
+2026-12-28 17:06:58,316 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.28-17.06.58Z-5564.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
